@@ -1,3 +1,6 @@
 * [Installation](https://github.com/camptocamp/bivac/wiki/Installation)
+  - [Docker](https://github.com/camptocamp/bivac/wiki/Installation#docker)
+  - [Rancher (Cattle)](https://github.com/camptocamp/bivac/wiki/Installation#rancher-cattle)
+  - [Kubernetes](https://github.com/camptocamp/bivac/wiki/Installation#kubernetes)
 * [Usage](https://github.com/camptocamp/bivac/wiki/Usage)
 * [API](https://github.com/camptocamp/bivac/wiki/API)

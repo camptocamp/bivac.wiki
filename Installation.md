@@ -62,3 +62,17 @@ services:
 ```
 
 **Please note that you must run Bivac in a system stack.**
+
+## Kubernetes
+
+### Using Helm
+
+```bash
+$ git clone https://github.com/camptocamp/bivac
+$ helm install --name bivac bivac/contrib/charts/bivac
+```
+_To browse the chart content: [https://github.com/camptocamp/bivac/tree/master/contrib/charts/bivac](https://github.com/camptocamp/bivac/tree/master/contrib/charts/bivac)._
+
+### Using Openshift template
+
+Please refer to https://github.com/camptocamp/bivac/tree/master/contrib/openshift.

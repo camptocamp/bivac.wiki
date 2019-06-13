@@ -6,5 +6,6 @@
 * [Usage](https://github.com/camptocamp/bivac/wiki/Usage)
   - [Backup a volume](https://github.com/camptocamp/bivac/wiki/Usage#backup-a-volume)
   - [Restore a volume](https://github.com/camptocamp/bivac/wiki/Usage#restore-a-volume)
+  - [Manage a remote Restic repository](https://github.com/camptocamp/bivac/wiki/Usage#manage-a-remote-restic-repository)
   - [Troubleshooting](https://github.com/camptocamp/bivac/wiki/Usage#troubleshooting)
 * [API](https://github.com/camptocamp/bivac/wiki/API)

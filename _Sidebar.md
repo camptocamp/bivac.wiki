@@ -1,4 +1,4 @@
-* [Architecture](https://github.com/camptocamp/bivac/wiki/Architecture)
+* [Overview](https://github.com/camptocamp/bivac/wiki/Home)
 * [Installation](https://github.com/camptocamp/bivac/wiki/Installation)
   - [Docker](https://github.com/camptocamp/bivac/wiki/Installation#docker)
   - [Rancher (Cattle)](https://github.com/camptocamp/bivac/wiki/Installation#rancher-cattle)

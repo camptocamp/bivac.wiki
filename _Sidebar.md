@@ -4,4 +4,7 @@
   - [Rancher (Cattle)](https://github.com/camptocamp/bivac/wiki/Installation#rancher-cattle)
   - [Kubernetes](https://github.com/camptocamp/bivac/wiki/Installation#kubernetes)
 * [Usage](https://github.com/camptocamp/bivac/wiki/Usage)
+  - [Backup a volume](https://github.com/camptocamp/bivac/wiki/Usage#backup-a-volume)
+  - [Restore a volume](https://github.com/camptocamp/bivac/wiki/Usage#restore-a-volume)
+  - [Troubleshooting](https://github.com/camptocamp/bivac/wiki/Usage#troubleshooting)
 * [API](https://github.com/camptocamp/bivac/wiki/API)

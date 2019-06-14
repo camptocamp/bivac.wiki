@@ -9,4 +9,5 @@
   - [Manage a remote Restic repository](https://github.com/camptocamp/bivac/wiki/Usage#manage-a-remote-restic-repository)
   - [Troubleshooting](https://github.com/camptocamp/bivac/wiki/Usage#troubleshooting)
 * [Providers](https://github.com/camptocamp/bivac/wiki/Providers)
+* [Monitoring](https://github.com/camptocamp/bivac/wiki/Monitoring)
 * [API](https://github.com/camptocamp/bivac/wiki/API)

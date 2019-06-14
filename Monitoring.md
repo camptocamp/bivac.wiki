@@ -1,5 +1,5 @@
 As it can be useful to monitor the backup process, Bivac publishes a Prometheus endpoint.
-Among the generic golang metrics, Bivac exposes few metrics:
+Among the generic golang metrics, Bivac exposes the following metrics:
 
 * **bivac_backupExitCode** returns `0` if the backup operation was successfully run and `1` when it failed.
 * **bivac_build_info** returns generic informations about the build currently in use.

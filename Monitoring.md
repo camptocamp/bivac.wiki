@@ -1,4 +1,9 @@
-As it can be useful to monitor the backup process, Bivac publishes a Prometheus endpoint which returns the following metrics among generic golang metrics:
+As it can be useful to monitor the backup process, Bivac publishes a Prometheus endpoint.
+Among the generic golang metrics, Bivac exposes few metrics:
+
+* **bivac_backupExitCode** returns `0` if the backup operation was successfully run and `1` when it failed.
+* **bivac_build_info** returns generic informations about the build currently in use.
+* **bivac_oldestBackup** returns the timestamp of the latest volume's backup.
 
 ```bash
 $ curl -H "Authorization: Bearer $BIVAC_SERVER_PSK" $BIVAC_REMOTE_SERVER/metrics

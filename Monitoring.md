@@ -1,4 +1,4 @@
-As it can be useful to monitor the backup process, Bivac publishes a Prometheus endpoint which returns the following metrics:
+As it can be useful to monitor the backup process, Bivac publishes a Prometheus endpoint which returns the following metrics among generic golang metrics:
 
 ```bash
 $ curl -H "Authorization: Bearer $BIVAC_SERVER_PSK" $BIVAC_REMOTE_SERVER/metrics

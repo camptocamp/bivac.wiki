@@ -11,4 +11,5 @@ bivac_build_info{build_date="2019-05-06",commit_sha="077a21cae2a96e2d14dd0c098f8
 # HELP bivac_oldestBackup Date of the oldest snapshot
 # TYPE bivac_oldestBackup gauge
 bivac_oldestBackup{hostname="testing",volume_id="canary",volume_name="canary"} 1.559249337e+09
+...
 ```

@@ -8,4 +8,7 @@ bivac_backupExitCode{hostname="testing",volume_id="canary",volume_name="canary"}
 # HELP bivac_build_info Bivac build informations
 # TYPE bivac_build_info gauge
 bivac_build_info{build_date="2019-05-06",commit_sha="077a21cae2a96e2d14dd0c098f8fe6e6fddaeb85",golang_version="go1.11.9",version="2.0.0-21-g077a21c"} 1.0
+# HELP bivac_oldestBackup Date of the oldest snapshot
+# TYPE bivac_oldestBackup gauge
+bivac_oldestBackup{hostname="testing",volume_id="canary",volume_name="canary"} 1.559249337e+09
 ```

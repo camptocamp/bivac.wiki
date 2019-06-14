@@ -5,6 +5,7 @@ Among the generic golang metrics, Bivac exposes few metrics:
 * **bivac_build_info** returns generic informations about the build currently in use.
 * **bivac_oldestBackup** returns the timestamp of the latest volume's backup.
 
+
 ```bash
 $ curl -H "Authorization: Bearer $BIVAC_SERVER_PSK" $BIVAC_REMOTE_SERVER/metrics
 # HELP bivac_backupExitCode Status of the last backup

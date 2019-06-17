@@ -25,4 +25,4 @@ If and once the pre-commands have been correctly executed, the manager deploys a
 
 Once it's done, the optional _post-commands_ are executed.
 
-If the pre-commands or post-commands failed Bivac report the backup as failed.
+If the pre-commands or post-commands fail, Bivac reports the backup as failed.

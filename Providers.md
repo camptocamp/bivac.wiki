@@ -4,7 +4,7 @@ If you want to add a new provider, change a pre-command or anything that require
 
 To use this custom file, you will have to set the environment variable `BIVAC_PROVIDERS_CONFIG=/path/to/your/file`.
 
-Currently Bivac support backups of the following "databases":
+Currently, Bivac supports backups of the following "databases":
 
 * PostgreSQL
 * MySQL

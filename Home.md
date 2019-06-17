@@ -1,4 +1,4 @@
-Bivac is tool which allows you to backup your containers volumes deployed on Docker Engine, Cattle or Kubernetes.
+Bivac is tool which allows you to backup your containers volumes deployed on Docker Engine, Cattle or Kubernetes. Bivac backups standard volumes but also databases storages (PostgreSQL, MySQL, OpenLDAP, MongoDB).
 
 ## Architecture
 
@@ -17,10 +17,12 @@ To address this issue, Bivac detects a volume type based on the providers config
 
 The second step is the _putting-local-data-to-a-remote-location_ process.
 
-If and once the pre-commands have been executed, the manager deploys a Bivac agent container _via_ the orchestrator's API. This container mounts the volume to back up and execute the following operations:
+If and once the pre-commands have been correctly executed, the manager deploys a Bivac agent container _via_ the orchestrator's API. This container mounts the volume to back up and execute the following operations:
 
 * Initialize a remote Restic repository if it doesn't exist.
 * Backup the files.
 * Cleanup the old snapshots.
 
 Once it's done, the optional _post-commands_ are executed.
+
+If the pre-commands or post-commands failed Bivac report the backup as failed.

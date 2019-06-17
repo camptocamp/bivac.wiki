@@ -1,30 +1,30 @@
-## Backup a volume                                                                                                                                                                                                                             
-                                                                                                                                                                                                                                               
-By default, Bivac will backup your volumes every day but you may want to manually force a backup of a volume.                                                                                                                                  
-                                                                                                                                                                                                                                               
-To do so, you must first list the volume to retrieve the one you want to backup:                                                                                                                                                               
-                                                                                                                                                                                                                                               
-```bash                                                                                                                                                                                                                                        
-$ bivac volumes                                                                                                                                                                                                                                
-ID              Name            Hostname      Mountpoint      LastBackupDate          LastBackupStatus        Backing up                                                                                                                       
-mysql           mysql           testing       /var/lib/mysql  2019-06-13 01:33:44     Success                 false                                                                                                                            
-ssh_config      ssh_config      testing       /etc/ssh        2019-06-13 01:43:12     Success                 false                                                                                                                            
-```                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                               
-Let's say you want to backup the volume `ssh_config`:                                                                                                                                                                                          
-                                                                                                                                                                                                                                               
-```bash                                                                                                                                                                                                                                        
-$ bivac backup ssh_config                                                                                                                                                                                                                      
-Backing up `ssh_config'...                                                                                                                                                                                                                     
-ID: ssh_config                                                                                                                                                                                                                                 
-Name: ssh_sshconfig                                                                                                                                                                                                                            
-Mountpoint: /etc/ssh                                                                                                                                                                                                                           
-Backup date: 2019-06-13 09:35:38                                                                                                                                                                                                               
-Backup status: Success                                                                                                                                                                                                                         
-Logs:                                                                                                                                                                                                                                          
-                                                                                                                                                                                                                                               
-        testInit                                                                                                                                                                                                                               
-        init                                                                                                                                                                                                                                   
+## Backup a volume
+
+By default, Bivac will backup your volumes every day but you may want to manually force a backup of a volume.
+
+To do so, you must first list the volume to retrieve the one you want to backup:
+
+```bash
+$ bivac volumes
+ID              Name            Hostname      Mountpoint      LastBackupDate          LastBackupStatus        Backing up
+mysql           mysql           testing       /var/lib/mysql  2019-06-13 01:33:44     Success                 false
+ssh_config      ssh_config      testing       /etc/ssh        2019-06-13 01:43:12     Success                 false
+```
+
+Let's say you want to backup the volume `ssh_config`:
+
+```bash
+$ bivac backup ssh_config
+Backing up `ssh_config'...
+ID: ssh_config
+Name: ssh_sshconfig
+Mountpoint: /etc/ssh
+Backup date: 2019-06-13 09:35:38
+Backup status: Success
+Logs:
+
+        testInit
+        init
         backup          [0]
                         Files:           0 new,     0 changed,    11 unmodified
                         Dirs:            0 new,     1 changed,     0 unmodified
@@ -80,13 +80,13 @@ Backup date: 2019-06-13 07:56:36
 Backup status: Success
 Logs:
 
-restore         [0] restoring <Snapshot 15583d4b of [/var/lib/docker/volumes/canary/_data] at 2019-06-13 07:56:13.905600644 +0000 UTC by root@testing> to /var/lib/docker/volumes/canary/_data/h3bf5TfCxKtisKYF                               
+restore         [0] restoring <Snapshot 15583d4b of [/var/lib/docker/volumes/canary/_data] at 2019-06-13 07:56:13.905600644 +0000 UTC by root@testing> to /var/lib/docker/volumes/canary/_data/h3bf5TfCxKtisKYF
 snapshots       [0] [{"time":"2019-06-13T07:56:13.905600644Z","tree":"e6790a6cf2fd100d01b3bcac795c8787411b0879c85d60514f109403d26890bf","paths":["/var/lib/docker/volumes/canary/_data"],"hostname":"testing","username":"root","id":"15583d4b11605ec552be08fd1fd76d7549aefa0104ab4111f629737d5c7f7a17","short_id":"15583d4b"}]
 ```
 
 ## Manage a remote Restic repository
 
-If you want to list volume's snapshots or retrieve some stats, you will have to use Restic and Bivac provides a good abstraction to do it.                                                                                                    
+If you want to list volume's snapshots or retrieve some stats, you will have to use Restic and Bivac provides a good abstraction to do it.
 
 Let's say you have volume called `canary` and you want to list the associate snapshots, then you'll simply run:
 

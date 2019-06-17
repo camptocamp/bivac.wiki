@@ -6,9 +6,9 @@ Among the generic golang metrics, Bivac exposes the following metrics:
 * **bivac_lastBackup** returns the timestamp of the latest volume's backup.
 * **bivac_oldestBackup** returns the timestamp of the oldest volume's backup.
 
-
+From a bivac agent container:
 ```bash
-$ curl -H "Authorization: Bearer $BIVAC_SERVER_PSK" $BIVAC_REMOTE_SERVER/metrics
+$ curl $BIVAC_REMOTE_SERVER/metrics
 # HELP bivac_backupExitCode Status of the last backup
 # TYPE bivac_backupExitCode gauge
 bivac_backupExitCode{hostname="testing",volume_id="canary",volume_name="canary"} 0.0

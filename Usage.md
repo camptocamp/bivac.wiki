@@ -2,7 +2,7 @@
 
 By default, Bivac will backup your volumes every day but you may want to manually force a backup of a volume.
 
-To do so, you must first list the volume to retrieve the one you want to backup:
+To do so, you must first list the volumes to retrieve the one you want to backup:
 
 ```bash
 $ bivac volumes

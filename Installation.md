@@ -61,15 +61,20 @@ services:
       io.rancher.container.create_agent: 'true'
 ```
 
-**Please note that you must run Bivac in a system stack.**
+**Please note that you must run Bivac as a system stack.**
 
 ## Kubernetes
 
 ### Using Helm
 
+Example:
 ```bash
 $ git clone https://github.com/camptocamp/bivac
-$ helm install --name bivac bivac/contrib/charts/bivac
+$ helm install \
+    --set targetURL=s3:s3.amazonaws.com/bivac-backups \
+    --set extraEnv[0].name=AWS_ACCESS_KEY_ID,extraEnv[0].value=<MY_ACCESS_KEY> \
+    --set extraEnv[1].name=AWS_SECRET_ACCESS_KEY,extraEnv[1].value=<MY_SECRET_ACCESS_KEY> \
+    --name bivac bivac/contrib/charts/bivac
 ```
 _To browse the chart content: [https://github.com/camptocamp/bivac/tree/master/contrib/charts/bivac](https://github.com/camptocamp/bivac/tree/master/contrib/charts/bivac)._
 
